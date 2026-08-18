@@ -242,6 +242,10 @@ function SignUpForm({ onSwitch }: { onSwitch: () => void }) {
             placeholder="+254 700 000 000"
             className={inputClass}
           />
+          <p className="text-xs text-[#717182] leading-relaxed mt-2">
+            We&apos;ll text a one-time passcode (OTP) to this number to verify your account.
+            Msg &amp; data rates may apply.
+          </p>
         </div>
 
         {/* Password */}
@@ -285,9 +289,9 @@ function SignUpForm({ onSwitch }: { onSwitch: () => void }) {
         {/* Terms */}
         <p className="text-xs text-[#717182] leading-relaxed">
           By continuing, you agree to our{' '}
-          <a href="#" className="text-[#162318] font-medium hover:underline">Terms of Service</a>
+          <a href="/terms" className="text-[#162318] font-medium hover:underline">Terms of Service</a>
           {' '}and{' '}
-          <a href="#" className="text-[#162318] font-medium hover:underline">Privacy Policy</a>
+          <a href="/privacy" className="text-[#162318] font-medium hover:underline">Privacy Policy</a>
         </p>
 
         {/* Create Account Button + Login link — side by side on tablet */}
