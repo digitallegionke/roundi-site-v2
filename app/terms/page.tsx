@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 };
 
-const lastUpdated = 'August 18, 2026';
+const lastUpdated = 'December 8, 2026';
 
 export default function TermsPage() {
   return (
@@ -28,7 +28,7 @@ export default function TermsPage() {
             <section>
               <p className="text-base text-gray-700 leading-relaxed">
                 These Terms &amp; Conditions ("Terms") govern your access to and use of Roundi's
-                website, dashboard, mobile applications, and related services (the "Service"),
+                website, dashboard, mobile applications (including the Roundi Driver app), and related services (the "Service"),
                 operated by Roundi ("Roundi", "we", "us", or "our"). By creating an account or
                 otherwise using the Service, you agree to these Terms and to our{' '}
                 <a href="/privacy" className="text-[#162318] font-medium hover:underline">
@@ -65,7 +65,23 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">3. Acceptable Use</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">3. Roundi Driver App</h2>
+              <p className="text-base text-gray-700 leading-relaxed mb-4">
+                If you use the Roundi Driver app, you also agree that:
+              </p>
+              <ul className="list-disc pl-6 space-y-2 text-base text-gray-700 leading-relaxed">
+                <li>You are at least 18, hold a valid driving licence for your vehicle, and will keep your details accurate.</li>
+                <li>You will follow traffic laws and not operate your phone in an unsafe way while driving.</li>
+                <li>Your location is shared while you have deliveries to do, including when the app is in the background, as described in our{' '}
+                  <a href="/privacy" className="text-[#162318] font-medium hover:underline">Privacy Policy</a>.</li>
+                <li>You will use customer details only to complete the delivery they relate to.</li>
+                <li>You will take photos and signatures only as genuine proof of delivery.</li>
+                <li>Mobile data used by the app may be charged by your carrier.</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">4. Acceptable Use</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 You agree not to misuse the Service, including by attempting to gain unauthorized
                 access to any account or system, interfering with the Service's operation, or
@@ -74,7 +90,7 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">4. Intellectual Property</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">5. Intellectual Property</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 The Service, including its software, design, and content, is owned by Roundi and
                 protected by intellectual property laws. We grant you a limited, non-exclusive,
@@ -83,16 +99,20 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">5. Termination</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">6. Termination</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 We may suspend or terminate your access to the Service if you violate these Terms.
                 You may stop using the Service and request account deletion at any time by
-                contacting us.
+                contacting us. Drivers can also{' '}
+                <a href="/delete-account" className="text-[#162318] font-medium hover:underline">
+                  delete their account
+                </a>
+                .
               </p>
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">6. Disclaimers &amp; Limitation of Liability</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">7. Disclaimers &amp; Limitation of Liability</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 The Service is provided "as is" without warranties of any kind. To the fullest
                 extent permitted by law, Roundi will not be liable for indirect, incidental, or
@@ -101,7 +121,14 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">7. Governing Law</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">8. App Stores</h2>
+              <p className="text-base text-gray-700 leading-relaxed mb-4">
+                If you download our app from Google Play or another app store, that store&apos;s terms also apply to the download. These Terms are between you and Roundi, not the store provider, and Roundi is responsible for the app and its support.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">9. Governing Law</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 These Terms are governed by the laws of Kenya, without regard to conflict of law
                 principles.
@@ -109,7 +136,7 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">8. Changes to These Terms</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">10. Changes to These Terms</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 We may update these Terms from time to time. Continued use of the Service after
                 changes take effect constitutes acceptance of the updated Terms.
@@ -117,7 +144,7 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">9. Contact Us</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-6">11. Contact Us</h2>
               <p className="text-base text-gray-700 leading-relaxed">
                 Roundi, Protectorate Flats, Mamlaka Road, Nairobi, Kenya
                 <br />
