@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 };
 
-const lastUpdated = 'August 18, 2026';
+const lastUpdated = 'December 8, 2026';
 
 export default function PrivacyPolicyPage() {
   return (
@@ -41,7 +41,9 @@ export default function PrivacyPolicyPage() {
               <ul className="list-disc pl-6 space-y-2 text-base text-gray-700 leading-relaxed">
                 <li>
                   <strong>Account information:</strong> name, email address, phone number, and
-                  password when you or your drivers create a Roundi account.
+                  password when you or your drivers create a Roundi account. Drivers using the Roundi
+                  Driver app also give their vehicle and driving licence details, and may add a
+                  profile photo.
                 </li>
                 <li>
                   <strong>Delivery and operational data:</strong> order details, delivery
@@ -128,6 +130,10 @@ export default function PrivacyPolicyPage() {
                 exercise any of these rights, contact us at{' '}
                 <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">
                   hello@roundi.africa
+                </a>
+                . Drivers can also{' '}
+                <a href="/delete-account" className="text-[#162318] font-medium hover:underline">
+                  delete their account
                 </a>
                 .
               </p>
