@@ -91,8 +91,8 @@ export default function PrivacyPolicyPage() {
               </p>
               <p className="text-base text-gray-700 leading-relaxed">
                 To get help, reply <strong>HELP</strong> to any message from us, or contact us at{' '}
-                <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">
-                  hello@roundi.africa
+                <a href="mailto:admin@roundi.africa" className="text-[#162318] font-medium hover:underline">
+                  admin@roundi.africa
                 </a>
                 . Where a message is not a required security/OTP message, you may reply{' '}
                 <strong>STOP</strong> to opt out of future messages of that type.
@@ -128,8 +128,8 @@ export default function PrivacyPolicyPage() {
                 Depending on your location, you may have the right to access, correct, delete, or
                 port your personal data, and to withdraw consent to receive messages from us. To
                 exercise any of these rights, contact us at{' '}
-                <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">
-                  hello@roundi.africa
+                <a href="mailto:admin@roundi.africa" className="text-[#162318] font-medium hover:underline">
+                  admin@roundi.africa
                 </a>
                 . Drivers can also{' '}
                 <a href="/delete-account" className="text-[#162318] font-medium hover:underline">
@@ -161,8 +161,8 @@ export default function PrivacyPolicyPage() {
                 Roundi, Protectorate Flats, Mamlaka Road, Nairobi, Kenya
                 <br />
                 Email:{' '}
-                <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">
-                  hello@roundi.africa
+                <a href="mailto:admin@roundi.africa" className="text-[#162318] font-medium hover:underline">
+                  admin@roundi.africa
                 </a>
                 <br />
                 Phone: +254 722 235314

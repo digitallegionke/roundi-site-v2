@@ -55,7 +55,7 @@ export function AuthPage() {
                 <Link href="/" className="text-white text-sm font-medium hover:text-white/80 transition">
                   Home
                 </Link>
-                <Link href="/about" className="text-white text-sm font-medium hover:text-white/80 transition">
+                <Link href="/#about-section" className="text-white text-sm font-medium hover:text-white/80 transition">
                   About
                 </Link>
                 <Link href="/blog" className="text-white text-sm font-medium hover:text-white/80 transition">

@@ -58,7 +58,7 @@ export default function TermsPage() {
               <ul className="list-disc pl-6 space-y-2 text-base text-gray-700 leading-relaxed">
                 <li>Message frequency varies and is generally limited to one OTP message per sign-in verification.</li>
                 <li>Message and data rates may apply, depending on your mobile carrier and plan.</li>
-                <li>Reply <strong>HELP</strong> to any message for assistance, or contact us at <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">hello@roundi.africa</a>.</li>
+                <li>Reply <strong>HELP</strong> to any message for assistance, or contact us at <a href="mailto:admin@roundi.africa" className="text-[#162318] font-medium hover:underline">admin@roundi.africa</a>.</li>
                 <li>Reply <strong>STOP</strong> to opt out of non-essential messages. Because OTP messages are required to securely sign in to your account, opting out of them may limit your ability to access the Service; you may instead close your account by contacting us.</li>
                 <li>Supported carriers are not liable for delayed or undelivered messages.</li>
               </ul>
@@ -122,8 +122,8 @@ export default function TermsPage() {
                 Roundi, Protectorate Flats, Mamlaka Road, Nairobi, Kenya
                 <br />
                 Email:{' '}
-                <a href="mailto:hello@roundi.africa" className="text-[#162318] font-medium hover:underline">
-                  hello@roundi.africa
+                <a href="mailto:admin@roundi.africa" className="text-[#162318] font-medium hover:underline">
+                  admin@roundi.africa
                 </a>
                 <br />
                 Phone: +254 722 235314

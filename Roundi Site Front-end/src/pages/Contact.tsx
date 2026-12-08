@@ -190,10 +190,10 @@ function ContactInfo() {
               Email
             </p>
             <a 
-              href="mailto:hello@roundi.africa"
+              href="mailto:admin@roundi.africa"
               className="font-['Inter:Regular',sans-serif] text-[14px] md:text-[15px] lg:text-[16px] text-[#162318] opacity-70 hover:opacity-100 transition-opacity"
             >
-              hello@roundi.africa
+              admin@roundi.africa
             </a>
           </div>
         </div>

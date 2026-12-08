@@ -115,7 +115,7 @@ export default function RootLayout({
       "@type": "ContactPoint",
       "telephone": "+254-722-235314",
       "contactType": "Customer Service",
-      "email": "hello@roundi.africa",
+      "email": "admin@roundi.africa",
       "availableLanguage": ["English", "Swahili"],
       "areaServed": "KE"
     },

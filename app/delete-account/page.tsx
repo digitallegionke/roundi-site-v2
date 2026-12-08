@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 };
 
-const mailto = `mailto:hello@roundi.africa?subject=${encodeURIComponent('Delete my Roundi Driver account')}&body=${encodeURIComponent(
+const mailto = `mailto:admin@roundi.africa?subject=${encodeURIComponent('Delete my Roundi Driver account')}&body=${encodeURIComponent(
   'Please delete my Roundi Driver account.\n\nName:\nPhone number on the account:\nEmail on the account:',
 )}`;
 
@@ -42,7 +42,7 @@ export default function DeleteAccountPage() {
               <p>
                 Email{' '}
                 <a href={mailto} className="text-[#162318] font-medium underline">
-                  hello@roundi.africa
+                  admin@roundi.africa
                 </a>{' '}
                 with your name and the phone number and email on your account. We may ask you to
                 confirm the account is yours before deleting it.

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export function Footer() {
   return (
@@ -95,6 +96,20 @@ export function Footer() {
                 </g>
               </svg>
             </div>
+          </div>
+          <div className="flex flex-wrap justify-center gap-x-[24px] gap-y-[12px] sm:px-[24px] font-sans font-medium text-[15px] md:text-[17px] text-white">
+            <Link href="/contact" className="hover:opacity-70 transition-opacity">
+              Contact
+            </Link>
+            <Link href="/blog" className="hover:opacity-70 transition-opacity">
+              Blog
+            </Link>
+            <Link href="/privacy" className="hover:opacity-70 transition-opacity">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:opacity-70 transition-opacity">
+              Terms &amp; Conditions
+            </Link>
           </div>
           <div className="content-stretch flex flex-row gap-[16px] sm:gap-[28px] md:gap-[34px] lg:gap-[38px] items-center relative shrink-0">
             <p className="font-sans font-medium leading-none not-italic relative shrink-0 text-[15px] sm:text-[17px] md:text-[19px] lg:text-[21px] text-nowrap text-white tracking-[-0.42px] whitespace-pre">

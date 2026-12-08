@@ -48,7 +48,7 @@ export default function ContactPage() {
                 <div className="flex items-start gap-4">
                   <Mail className="w-6 h-6 text-gray-700 mt-1 flex-shrink-0" />
                   <div>
-                    <p className="text-gray-600 text-sm">hello@roundi.africa</p>
+                    <p className="text-gray-600 text-sm">admin@roundi.africa</p>
                   </div>
                 </div>
 
